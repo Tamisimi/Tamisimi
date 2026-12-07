@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Animated Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a8a,100:2563eb&height=180&section=header&text=Quoc%20Loc&fontSize=44&fontColor=f8fafc&fontAlignY=38&desc=IT%20Student%20%7C%20Java%20Backend%20%26%20React%20Fullstack%20Developer&descSize=16&descAlignY=60&descColor=cbd5e1&animation=fadeIn" alt="Quoc Loc Header" />
+<!-- Header Banner -->
+<img width="100%" src="./assets/header.svg" alt="Pham Quoc Loc Header" />
 
 <!-- Typing Animation -->
 <a href="https://github.com/Tamisimi">
@@ -15,10 +15,10 @@
 <a href="mailto:alexmd0107@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact%20Me-1e293b?style=flat-square&logo=gmail&logoColor=3b82f6" alt="Email" />
 </a>
-<!-- Uncomment and add your CV / LinkedIn URL when ready:
-<a href="https://drive.google.com/file/d/YOUR_CV_ID/view" target="_blank">
+<a href="https://drive.google.com/file/d/1aWgP6GXO1-oHNZich8RDyEnxZazO2tqC/view?usp=sharing" target="_blank">
   <img src="https://img.shields.io/badge/Resume%20%2F%20CV-View%20PDF-2563eb?style=flat-square&logo=googledrive&logoColor=ffffff" alt="Resume / CV" />
 </a>
+<!-- Uncomment and add your LinkedIn URL when ready:
 <a href="https://www.linkedin.com/in/your-linkedin-username" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-1e293b?style=flat-square&logo=linkedin&logoColor=3b82f6" alt="LinkedIn" />
 </a>
@@ -115,7 +115,7 @@ I am **Pham Quoc Loc (`Tamisimi`)**, an Information Technology student focusing 
   <img width="100%" alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Tamisimi/Tamisimi/output/github-contribution-grid-snake-dark.svg" />
 </picture>
 
-<!-- Animated Footer -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a8a,100:2563eb&height=100&section=footer" alt="Quoc Loc Footer" />
+<!-- Footer Banner -->
+<img width="100%" src="./assets/footer.svg" alt="Pham Quoc Loc Footer" />
 
 </div>
